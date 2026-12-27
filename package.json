@@ -1,9 +1,16 @@
 {
-  "name": "@local/weekly-planner",
+  "name": "lxc0205-dsh-todo",
   "version": "1.0.0",
-  "private": true,
   "type": "module",
-  "description": "A week-view task planner for DSH that moves unfinished tasks to the current day.",
+  "description": "A left-sidebar weekly task planner for DeepSeek Harness (DSH) with daily task editing, rollover of unfinished tasks to the current day, and per-day completion counts.",
+  "license": "MIT",
+  "keywords": ["dsh", "dsh-plugin", "todo", "planner", "schedule", "weekly"],
+  "homepage": "https://github.com/lxc0205/dsh-todo#readme",
+  "bugs": { "url": "https://github.com/lxc0205/dsh-todo/issues" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lxc0205/dsh-todo.git"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
@@ -17,7 +24,7 @@
     "locale/*.json",
     "docs",
     "icon.svg",
-    "tasks.json"
+    "icon-180.png"
   ],
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },

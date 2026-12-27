@@ -14,9 +14,10 @@ A left-sidebar weekly task planner for DeepSeek Harness (DSH).
 
 ## Install
 
-Install directly from GitHub in DSH:
+Install from the DSH plugin market (Discover) or directly from GitHub:
 
 ```
+dsh plugin add lxc0205-dsh-todo
 dsh plugin add lxc0205/dsh-todo
 ```
 
